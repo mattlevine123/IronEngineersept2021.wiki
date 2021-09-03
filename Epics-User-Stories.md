@@ -18,5 +18,4 @@ Create Safari<br/>
 Cancel Safari<br/>
 Create/Manage Locations<br/>
 Create/Manage Animals<br/>
-Create/Manage Vehicles<br/>
 Create/Manage Equipment<br/>
