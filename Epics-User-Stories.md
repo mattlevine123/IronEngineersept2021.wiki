@@ -3,6 +3,7 @@
 
 ***
 
+Browse Safari<br/>
 Book a safari<br/>
 Review safari<br/>
 Cancel Safari<br/>
